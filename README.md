@@ -2,9 +2,9 @@
 
 # Hi, I'm Felipe Campolina 👋
 
-### Software Engineer · Cybersecurity and Ethical Hacking Enthusiast
+### Software Engineer · Platform Engineering & Cybersecurity Enthusiast
 
-I build software that connects **people, data, and healthcare**. My work focuses on full-stack development and healthcare integrations, and I’m expanding my skills in cloud infrastructure, AI, and cybersecurity.
+I build software that connects **people, data, and healthcare**. My work focuses on full-stack development and healthcare integrations, with a strong interest in **Platform Engineering, Cloud Infrastructure, DevOps, Observability, and Cybersecurity**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/felipe-campolina)
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:felipecampolinacc@gmail.com)
@@ -16,11 +16,14 @@ I build software that connects **people, data, and healthcare**. My work focuses
 
 ## About me
 
-- 💻 I’m currently working on [SACIH+ Integration System](https://plus.sacihweb.com/auth/login)
+- 💻 I’m currently working on [SACIH+ Integration System](https://plus.sacihweb.com/auth/login).
 - 🧩 I enjoy solving problems across backend, frontend, databases, and infrastructure.
-- 🌱 Currently learning **Go, Kubernetes, Docker, and ethical hacking**.
-- 🤝 Open to collaborating on thoughtful **open-source and software projects**.
-- 💬 Ask me about **full-stack development, integrations, databases, and technology**.
+- ☁️ Interested in **Platform Engineering, Cloud Infrastructure, and DevOps**.
+- 📊 Exploring **Observability, Monitoring, and Container Orchestration**.
+- 🔐 Enthusiast of **Cybersecurity and Ethical Hacking**.
+- 🌱 Continuously expanding my technical skills and learning new technologies.
+- 🤝 Open to collaborating on **open-source and software projects**.
+- 💬 Ask me about **full-stack development, healthcare integrations, databases, and infrastructure**.
 
 ## Technologies
 
@@ -39,12 +42,18 @@ I build software that connects **people, data, and healthcare**. My work focuses
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-**Infrastructure & tools**  
+**Cloud, DevOps & Infrastructure**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**Observability & Monitoring**  
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Loki](https://img.shields.io/badge/Loki-F5A800?style=flat&logo=grafana&logoColor=white)
+![Promtail](https://img.shields.io/badge/Promtail-F46800?style=flat&logo=grafana&logoColor=white)
 
 **Data & machine learning**  
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
