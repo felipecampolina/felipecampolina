@@ -8,7 +8,7 @@ I build software that connects **people, data, and healthcare**. My work focuses
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/felipe-campolina)
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:felipecampolinacc@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-View-333333?style=flat&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/12VqJN8CDYtcAXhnyOiMcQeuJ6pCzagca/view?usp=sharing)
+[![Resume](https://img.shields.io/badge/Resume-View-333333?style=flat&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/10WBqGT94xJSOwH-bynWgmzO7lnplzVfl/view?usp=sharing)
 
 </div>
 
